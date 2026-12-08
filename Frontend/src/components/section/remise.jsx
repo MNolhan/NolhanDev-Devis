@@ -9,7 +9,7 @@ export default function Remise() {
                 <div className="remise__form">
                     <Input label="Nombre" max={100} name="Nombre" type="number" placeholder="Ex. 10" />
                     <Input label="Type" name="Type" type="text" placeholder="Ex. %" />
-                    <Input label="Raison" name="Raison" type="text" placeholder="Ex. " />
+                    <Input label="Raison" name="Raison" type="text" placeholder="Raison de la remise" />
                 </div>
             </div>
         </div>
