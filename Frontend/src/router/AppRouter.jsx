@@ -57,6 +57,17 @@ export default function AppRouter() {
             </>
           }
         />
+        <Route 
+          path="/apercu"
+          element={
+            <>
+              <Loader />
+              <Header />
+              <Title title="Aperçu du devis" subtitle="Voici un aperçu du devis généré." />
+              <Footer />
+            </>
+          }
+        />
       </Routes>
     </BrowserRouter>
   )
