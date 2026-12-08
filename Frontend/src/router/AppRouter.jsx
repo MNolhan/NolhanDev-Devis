@@ -10,6 +10,7 @@ import Footer from '../components/layouts/footer'
 import Fonctionnalite from '../components/section/fonctionnalite'
 import Recapitulatif from '../components/section/recapitulatif'
 import ScrollWatcher from '../components/ui/scrollwatcher'
+import Loader from '../components/ui/loader'
 
 import { useState } from 'react'
 
@@ -42,6 +43,7 @@ export default function AppRouter() {
           path="/"
           element={
             <>
+              <Loader />
               <Header />
               <Title title="Nouveau devis" subtitle="Remplissez les informations ci-dessous pour générer un devis." />
               <InfoClient />
