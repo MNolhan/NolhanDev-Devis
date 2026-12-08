@@ -5,6 +5,7 @@ import InfoClient from '../components/section/infoclient'
 import Formule from '../components/section/formule'
 import Frais from '../components/section/frais'
 import Intervention from '../components/section/intervention'
+import Remise from '../components/section/remise'
 import Footer from '../components/layouts/footer'
 
 export default function AppRouter() {
@@ -21,6 +22,7 @@ export default function AppRouter() {
               <Formule />
               <Frais />
               <Intervention />
+              <Remise />
               <Footer />
             </>
           }
