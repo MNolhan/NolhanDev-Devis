@@ -1,0 +1,44 @@
+@use './abstracts/__variables' as *;
+
+// -- Container --
+
+@use './abstracts/__container' as *;
+
+// -- Layouts --
+
+@use './layouts/__header' as *;
+@use './layouts/__title' as *;
+
+// -- UI --
+
+@use './ui/__input' as *;
+@use './ui/__header_card' as *;
+@use './ui/__formule_card' as *;
+@use './ui/__frais_card' as *;
+
+// -- Section --
+
+@use './section/__infoclient' as *;
+@use './section/__formule' as *;
+@use './section/__frais' as *;
+
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+::selection {
+  background-color: $textred-soft;
+  color: $white;
+}
+
+body {
+  margin: 0;
+  background-color: $light-bg;
+}
+
+html {
+  scroll-behavior: smooth;
+}

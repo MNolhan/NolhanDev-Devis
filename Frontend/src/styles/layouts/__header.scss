@@ -1,0 +1,29 @@
+@use '../abstracts/_variables' as *;
+
+.nav {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: $space-md $space-xl;
+  padding: $space-lg 0;
+  background-color: $bg;
+
+  &__logo {
+    z-index: $z-header;
+    color: $textColor;
+    font-family: $font-family;
+    font-size: $fs-xl;
+    font-weight: $fw-bold;
+    text-decoration: none;
+
+    &-text {
+      color: $textColor;
+    }
+
+    &-accent {
+      color: $textred;
+    }
+  }
+}
