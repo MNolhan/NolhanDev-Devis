@@ -28,6 +28,14 @@
     color: $textColor;
   }
 
+  &--tertiary {
+    display: flex;
+    justify-content: center;
+    background-color: transparent;
+    border: 1px solid $light-border;
+    color: $light-text;
+  }
+
   &:hover {
     background-color: transparent;
     color: $textred;
