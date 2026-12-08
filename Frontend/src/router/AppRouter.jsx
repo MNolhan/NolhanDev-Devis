@@ -4,6 +4,7 @@ import Header from '../components/layouts/header'
 import InfoClient from '../components/section/infoclient'
 import Formule from '../components/section/formule'
 import Frais from '../components/section/frais'
+import Intervention from '../components/section/intervention'
 
 export default function AppRouter() {
   return (
@@ -18,6 +19,7 @@ export default function AppRouter() {
               <InfoClient />
               <Formule />
               <Frais />
+              <Intervention />
             </>
           }
         />

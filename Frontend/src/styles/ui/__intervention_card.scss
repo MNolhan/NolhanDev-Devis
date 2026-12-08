@@ -1,0 +1,28 @@
+@use '../abstracts/_variables' as *;
+
+.InterventionCard {
+    display: flex;
+    flex-direction: column;
+    gap: $space-sm;
+    border: 1px dashed $light-border-strong;
+    padding: $space-lg;
+    border-radius: $radius-sm;
+    transition: $transition-base;
+
+    &__title{
+        margin: 0;
+    }
+
+    &__description{
+        margin: 0;
+    }
+
+    &__prix {
+        margin: 0;
+    }
+
+    &:hover{
+        border-color: $textred;
+        cursor: pointer;
+    }
+}

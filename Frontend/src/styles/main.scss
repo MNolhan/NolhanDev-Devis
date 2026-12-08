@@ -15,13 +15,14 @@
 @use './ui/__header_card' as *;
 @use './ui/__formule_card' as *;
 @use './ui/__frais_card' as *;
+@use './ui/__intervention_card' as *;
 
 // -- Section --
 
 @use './section/__infoclient' as *;
 @use './section/__formule' as *;
 @use './section/__frais' as *;
-
+@use './section/__intervention' as *;
 
 *,
 *::before,
