@@ -27,7 +27,7 @@ export default function Fonctionnalite({fonctionnalites, setFonctionnalites}) {
     const total = fonctionnalites.reduce((sum, item) => sum + item.temps, 0) * 35;
 
     return (
-        <div className="container-2" id="fonctionnalite">
+        <div className="container-2" id="fonctionnalites">
             <div className="fonctionnalite">
                 <HeaderCard icon="3" title="Fonctionnalités" />
                 <div className="fonctionnalite__form">

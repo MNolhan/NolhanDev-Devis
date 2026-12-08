@@ -50,3 +50,18 @@ body {
 html {
   scroll-behavior: smooth;
 }
+
+// -- Scrollbar --
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: $gray-50;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, $red-500, $red-400);
+  border-radius: $radius-sm;
+}
