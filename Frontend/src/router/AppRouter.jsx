@@ -9,6 +9,7 @@ import Remise from '../components/section/remise'
 import Footer from '../components/layouts/footer'
 import Fonctionnalite from '../components/section/fonctionnalite'
 import Recapitulatif from '../components/section/recapitulatif'
+import ScrollWatcher from '../components/ui/scrollwatcher'
 
 import { useState } from 'react'
 
@@ -35,6 +36,7 @@ export default function AppRouter() {
 
   return (
     <BrowserRouter>
+      <ScrollWatcher />
       <Routes>
         <Route
           path="/"
