@@ -52,7 +52,10 @@ export default function Recapitulatif({ totalFormule, totalFonctionnalites, tota
                         <p className="recapitulatif__value">{Temps}</p>
                     </div>
                 </div>
-                <Bouton variant="primary">Générer le devis</Bouton>
+                <div className="recapitulatif__actions">
+                    <Bouton variant="primary">Générer le devis</Bouton>
+                    <Bouton variant="secondary">Enregistrer le devis</Bouton>
+                </div>
             </div>
         </div>
     )

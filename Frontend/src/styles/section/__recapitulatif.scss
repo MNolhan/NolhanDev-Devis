@@ -46,16 +46,18 @@
         gap: $space-lg;
     }
 
-    &__button {
-        display: flex;
-        justify-content: flex-end;
-    }
-
     &__modalities {
         display: flex;
         flex-direction: column;
         background-color: $gray-850;
         padding: $space-md $space-xl;
         border-radius: $radius-sm;
+    }
+
+    &__actions {
+        display: flex;
+        flex-direction: column;
+        gap : $space-xs;
+        width: 100%;
     }
 }
