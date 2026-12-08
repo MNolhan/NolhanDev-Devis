@@ -35,22 +35,40 @@
   &__menu {
     &-inner{
       display: flex;
-      gap: $space-lg;
+      gap: $space-2xl;
     }
   }
 
-  &__link{
-    text-decoration: none;
+  &__link {
+    position: relative;
+    color: $textColor-dim;
     font-family: $font-family;
-    font-weight: $fw-semibold;
-    color: $textColor;
+    font-size: $fs-sm;
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-underline-offset: 6px;
     transition: $transition-base;
 
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: -3px;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background-color: $textred;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.3s ease-in-out;
+    }
+
     &:hover {
-      border-color: $textred;
-      background-color: transparent;
-      color: $textred;
-      cursor: pointer;
+      color: $textColor;
+
+      &::after {
+        transform: scaleX(1);
+        transform-origin: left;
+      }
     }
   }
 }

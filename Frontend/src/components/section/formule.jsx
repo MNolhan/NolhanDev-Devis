@@ -3,7 +3,7 @@ import FormuleCard from '../ui/formule_card'
 
 export default function Formule() {
     return (
-        <div className="container-2">
+        <div className="container-2" id="formule">
             <div className="formule">
                 <HeaderCard icon="2" title="Formule" />
                 <div className="formule__form">

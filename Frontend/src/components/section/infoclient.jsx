@@ -3,7 +3,7 @@ import HeaderCard from '../ui/header_card'
 
 export default function InfoClient() {
     return (
-        <div className="container-2">
+        <div className="container-2" id="client">
             <div className="infoclient">
                 <HeaderCard icon="1" title="Client" />
                 <div className="infoclient__form">

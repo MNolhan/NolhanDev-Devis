@@ -3,7 +3,7 @@ import FraisCard from '../ui/frais_card'
 
 export default function Frais() {
     return (
-        <div className="container-2">
+        <div className="container-2" id="frais">
             <div className="frais">
                 <HeaderCard icon="4" title="Frais externes" />
                 <div className="frais__form">
