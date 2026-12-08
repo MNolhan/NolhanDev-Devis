@@ -9,7 +9,7 @@ export default function Header() {
           <a href="#home" className="nav__logo">
             <span className="nav__logo-text">Nolhan</span>
             <span className="nav__logo-accent">Dev</span>
-            <span className="nav__logo-text">. Devis</span>
+            <span className="nav__logo-text">.Devis</span>
           </a>
 
           <nav className="nav__menu" id="nav-menu">
