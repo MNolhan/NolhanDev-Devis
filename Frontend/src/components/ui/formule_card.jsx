@@ -2,13 +2,15 @@ export default function FormuleCard({
     temps,
     titre,
     description,
-    prix
+    prix,
+    checked,
+    onChange,
 }) {
     return (
         <div className="FormuleCard">
             <div className="FormuleCard__header">
                 <p className="FormuleCard__temps">{temps}</p>
-                <input type="radio" name="formule" className="FormuleCard__radio" />
+                <input type="radio" name="formule" className="FormuleCard__radio" checked={checked} onChange={onChange} />
             </div>
             <h2 className="FormuleCard__titre">{titre}</h2>
             <p className="FormuleCard__description">{description}</p>

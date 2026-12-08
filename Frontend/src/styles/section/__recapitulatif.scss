@@ -1,0 +1,61 @@
+@use '../abstracts/_variables' as *;
+
+.recapitulatif {
+    display: flex;
+    flex-direction: column;
+    gap: $space-lg;
+    font-family: $font-family;
+    background-color: $bg;
+    padding: $space-xl $space-2xl;
+    border-radius: $radius-md;
+    border: 1px solid $light-border;
+    color: $textColor;
+
+    &__title,
+    &__label,
+    &__value {
+        margin: 0;
+    }
+
+    &__label,
+    &__value {
+        padding: $space-xs 0;
+
+        &--discount {
+            padding: $space-xs $space-sm;
+            border-radius: $radius-sm;
+            border: 1px solid $dark-border;
+        }
+    }
+
+    &__label {
+        color : $textColor-dim;
+    }
+
+    &__separator {
+        width: 100%;
+        height: 1px;
+        background-color: rgba($textColor-dim, 0.3);
+        margin: $space-lg 0;
+    }
+
+    &__item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: $space-lg;
+    }
+
+    &__button {
+        display: flex;
+        justify-content: flex-end;
+    }
+
+    &__modalities {
+        display: flex;
+        flex-direction: column;
+        background-color: $surface-2;
+        padding: $space-md $space-xl;
+        border-radius: $radius-sm;
+    }
+}

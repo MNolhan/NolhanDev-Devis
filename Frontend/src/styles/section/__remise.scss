@@ -12,7 +12,7 @@
 
     &__form {   
         display: grid;
-        grid-template-columns: 100px 100px 1fr;
+        grid-template-columns: 100px 1fr;
         gap: $space-lg;
     }
 }

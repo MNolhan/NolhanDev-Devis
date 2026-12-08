@@ -4,8 +4,7 @@ import Bouton from '../ui/bouton'
 import { useState } from 'react'
 import TrashIcon from '../icon/trash-icon'
 
-export default function Fonctionnalite() {
-    const [fonctionnalites, setFonctionnalites] = useState([])
+export default function Fonctionnalite({fonctionnalites, setFonctionnalites}) {
     const [titre, setTitre] = useState('')
     const [temps, setTemps] = useState('')
 
