@@ -6,7 +6,7 @@ export default function Header() {
       <div className="navcontainer">
         <header className="nav" id="nav">
 
-          <a href="#home" className="nav__logo">
+          <a href="/" className="nav__logo">
             <span className="nav__logo-text">Nolhan</span>
             <span className="nav__logo-accent">Dev</span>
             <span className="nav__logo-text">.</span>
