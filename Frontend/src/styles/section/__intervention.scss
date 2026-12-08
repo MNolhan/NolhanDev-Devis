@@ -13,6 +13,6 @@
     &__form {   
         display: grid;
         grid-template-columns: repeat(3, 1fr);
-        gap: $space-lg;
+        gap: $space-md;
     }
 }
