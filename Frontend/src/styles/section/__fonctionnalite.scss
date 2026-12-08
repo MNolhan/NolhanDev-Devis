@@ -5,10 +5,10 @@
     flex-direction: column;
     gap: $space-lg;
     font-family: $font-family;
-    background-color: $light-surface;
+    background-color: $white;
     padding: $space-xl $space-2xl;
     border-radius: $radius-md;
-    border: 1px solid $light-border;
+    border: 1px solid $gray-150;
 
     &__form {
         display: grid;
@@ -25,7 +25,7 @@
     &__separator {
         width: 100%;
         height: 1px;
-        background-color: $light-border;
+        background-color: $gray-150;
     }
 
     &__vide {
@@ -68,7 +68,7 @@
         align-items: center;
         justify-content: space-between;
         padding: 0 $space-lg;
-        color: $textred;
+        color: $red-500;
 
         &-title{
             font-size: $fs-lg;

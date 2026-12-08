@@ -5,10 +5,10 @@
     flex-direction: column;
     gap: $space-lg;
     font-family: $font-family;
-    background-color: $light-surface;
+    background-color: $white;
     padding: $space-xl $space-2xl;
     border-radius: $radius-md;
-    border: 1px solid $light-border;
+    border: 1px solid $gray-150;
 
     &__form {   
         display: grid;

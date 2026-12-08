@@ -5,7 +5,7 @@
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
-    border: 1px solid $light-border-strong;
+    border: 1px solid $gray-200;
     padding: $space-lg;
     border-radius: $radius-xs;
 
@@ -19,25 +19,18 @@
     &__checkbox {
         width: 22px;
         height: 22px;
-        accent-color: $textred;
+        accent-color: $red-500;
         transition: border 0.15s ease;
     }
 
     &:has(.FraisCard__checkbox:checked) {
-        border-color: $textred;
-        background-color: $textred-tint;
+        border-color: $red-500;
+        background-color: $red-50;
     }
 
-    &__title {
-        margin: 0;
-    }
-
-    &__temps{
-        margin: 0;
-    }
-
+    &__title,
+    &__temps,
     &__prix {
         margin: 0;
     }
-
 }

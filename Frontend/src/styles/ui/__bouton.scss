@@ -15,9 +15,9 @@
   &--primary {
     display: flex;
     justify-content: center;
-    background-color: $textred;
-    color: $textColor;
-    border: 1px solid $textred;
+    background-color: $red-500;
+    color: $gray-75;
+    border: 1px solid $red-500;
   }
 
   &--secondary {
@@ -25,21 +25,21 @@
     justify-content: center;
     background-color: transparent;
     border: $border;
-    color: $textColor;
+    color: $gray-75;
   }
 
   &--tertiary {
     display: flex;
     justify-content: center;
     background-color: transparent;
-    border: 1px solid $light-border;
-    color: $light-text;
+    border: 1px solid $gray-150;
+    color: $gray-950;
   }
 
   &:hover {
     background-color: transparent;
-    color: $textred;
-    border: 1px solid $textred;
+    color: $red-500;
+    border: 1px solid $red-500;
     cursor: pointer;
   }
 }
