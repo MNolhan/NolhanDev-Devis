@@ -1,5 +1,9 @@
 @use '../abstracts/_variables' as *;
 
+.header {
+  background-color: $bg;
+}
+
 .nav {
   position: relative;
   display: flex;
@@ -9,6 +13,7 @@
   gap: $space-md $space-xl;
   padding: $space-lg 0;
   background-color: $bg;
+  // height:91px;
 
   &__logo {
     z-index: $z-header;
@@ -24,6 +29,28 @@
 
     &-accent {
       color: $textred;
+    }
+  }
+
+  &__menu {
+    &-inner{
+      display: flex;
+      gap: $space-lg;
+    }
+  }
+
+  &__link{
+    text-decoration: none;
+    font-family: $font-family;
+    font-weight: $fw-semibold;
+    color: $textColor;
+    transition: $transition-base;
+
+    &:hover {
+      border-color: $textred;
+      background-color: transparent;
+      color: $textred;
+      cursor: pointer;
     }
   }
 }
