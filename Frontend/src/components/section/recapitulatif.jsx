@@ -36,6 +36,10 @@ export default function Recapitulatif({ totalFormule, totalFonctionnalites, tota
                     </div>
                     <div className="recapitulatif__separator"></div>
                     <div className="recapitulatif__item recapitulatif__item--total">
+                        <p className="recapitulatif__label">Total (sans la remise)</p>
+                        <p className="recapitulatif__value">{totalFormule + totalFonctionnalites + totalFrais} €</p>
+                    </div>
+                    <div className="recapitulatif__item recapitulatif__item--total">
                         <p className="recapitulatif__label">Net à payer</p>
                         <p className="recapitulatif__value">{total} €</p>
                     </div>
