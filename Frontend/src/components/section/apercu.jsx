@@ -158,6 +158,12 @@ export default function Apercu({
                                 <p className="apercu__total-right-text">Remise</p>
                                 <p className="apercu__total-right-price">{nombre} %</p>
                             </div>
+                            {nombre > 0 && (
+                                <div className="apercu__total-right-item">
+                                    <p className="apercu__total-right-text">Raison</p>
+                                    <p className="apercu__total-right-price">{raison}</p>
+                                </div>
+                            )}
                             <div className="apercu__total-sum">
                                 <p className="apercu__total-sum-text">Net à Payer</p>
                                 <p className="apercu__total-sum-price">{totalHT} €</p>
