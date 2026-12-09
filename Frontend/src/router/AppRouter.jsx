@@ -1,4 +1,4 @@
-
+import PageNotFound from '../components/layouts/pagenotfound'
 import Title from '../components/layouts/title'
 import Header from '../components/layouts/header'
 import InfoClient from '../components/section/infoclient'
@@ -10,7 +10,6 @@ import Footer from '../components/layouts/footer'
 import Fonctionnalite from '../components/section/fonctionnalite'
 import Recapitulatif from '../components/section/recapitulatif'
 import ScrollWatcher from '../components/ui/scrollwatcher'
-import Loader from '../components/ui/loader'
 import Apercu from '../components/section/apercu'
 import ScrollToTop from '../components/ui/scrolltotop'
 
@@ -56,7 +55,6 @@ export default function AppRouter() {
           path="/"
           element={
             <>
-              <Loader />
               <Header />
               <Title 
                 title="Nouveau devis" 
@@ -115,7 +113,6 @@ export default function AppRouter() {
           path="/apercu"
           element={
             <>
-              <Loader />
               <Header />
               <Title 
                 title="Aperçu du devis" 
@@ -141,6 +138,7 @@ export default function AppRouter() {
             </>
           }
         />
+        <Route path="*" element={<PageNotFound />} />
       </Routes>
     </BrowserRouter>
   )

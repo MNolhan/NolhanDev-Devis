@@ -1,0 +1,87 @@
+@use '../abstracts/_variables' as *;
+
+.page-not-found {
+  background-color: $gray-950;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: $space-md;
+  height: 100vh;
+  text-align: center;
+
+  &__logo {
+    font-family: $font-family;
+    font-size: $fs-4xl;
+    color: $gray-75;
+    margin: 0;
+
+    &-accent {
+      color: $red-500;
+    }
+  }
+
+  &__title {
+    font-family: $font-family;
+    font-size: $fs-6xl;
+    font-weight: $fw-bold;
+    margin: $space-xl 0 0 0;
+    color: $gray-400;
+  }
+
+  &__message {
+    font-family: $font-family;
+    font-size: $fs-2xl;
+    margin: 0 0 $space-xl 0;
+    color: $gray-400;
+  }
+}
+
+@media (max-width: $wideScreen){
+  .page-not-found {
+    &__logo {
+      font-size: $fs-3xl;
+    }
+
+    &__title {
+      font-size: $fs-5xl;
+    }
+
+    &__message {
+      font-size: $fs-xl;
+    }
+  }
+}
+
+@media (max-width: $LaptopScreen){
+  .page-not-found {
+    &__logo {
+      font-size: $fs-2xl;
+    }
+
+    &__title {
+      font-size: $fs-4xl;
+    }
+
+    &__message {
+      font-size: $fs-lg;
+    }
+  }
+}
+
+@media (max-width: $tabletScreen){
+  .page-not-found {
+    &__logo {
+      font-size: $fs-xl;
+    }
+
+    &__title {
+      font-size: $fs-3xl;
+    }
+
+    &__message {
+      font-size: $fs-md;
+    }
+  }
+}
