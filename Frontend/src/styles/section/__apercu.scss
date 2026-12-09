@@ -1,0 +1,70 @@
+@use '../abstracts/_variables' as *;
+
+.apercu {
+    font-family: $font-family;
+
+    &__page{
+        width: 210mm;
+        min-height: 297mm;
+        margin: 0 auto;
+        border: 1px solid $gray-150;
+        background-color: $white;
+    }
+
+    &__header{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: $space-xl $space-2xl;
+        background-color: $gray-950;
+        font-weight: $fw-bold;
+        font-family: $font-family;
+    }
+
+    &__logo {
+        z-index: $z-header;
+        color: $gray-75;
+        font-size: $fs-lg;
+        font-weight: $fw-bold;
+        text-decoration: none;
+
+        &-text {
+            color: $gray-75;
+        }
+
+        &-accent {
+            color: $red-500;
+        }
+    }
+
+    &__text {
+        font-size: $fs-md;
+        color: $gray-950;
+        color: $gray-75;
+        margin: 0;
+    }
+
+    &__content{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        font-family: $font-family;
+
+        &-title{
+            margin: 0;
+            font-size: $fs-md;
+            font-weight: $fw-bold;
+        }
+
+        &-text{
+            margin: 0;
+            font-size: $fs-sm;
+        }
+    }
+
+    &__actions{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: $space-2xl 0 0;
+    }
+}

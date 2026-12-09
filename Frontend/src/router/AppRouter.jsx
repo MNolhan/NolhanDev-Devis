@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+
 import Title from '../components/layouts/title'
 import Header from '../components/layouts/header'
 import InfoClient from '../components/section/infoclient'
@@ -11,10 +11,21 @@ import Fonctionnalite from '../components/section/fonctionnalite'
 import Recapitulatif from '../components/section/recapitulatif'
 import ScrollWatcher from '../components/ui/scrollwatcher'
 import Loader from '../components/ui/loader'
+import Apercu from '../components/section/apercu'
+import ScrollToTop from '../components/ui/scrolltotop'
 
 import { useState } from 'react'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
 
 export default function AppRouter() {
+
+  //! Client
+  const [prenom, setPrenom] = useState('')
+  const [nom, setNom] = useState('')
+  const [entreprise, setEntreprise] = useState('')
+  const [email, setEmail] = useState('')
+  const [telephone, setTelephone] = useState('')
+  const [objet, setObjet] = useState('')
 
   //! Formule
   const [FormulePrice, setFormulePrice] = useState(0)
@@ -37,6 +48,7 @@ export default function AppRouter() {
 
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <ScrollWatcher />
       <Routes>
         <Route
@@ -45,14 +57,53 @@ export default function AppRouter() {
             <>
               <Loader />
               <Header />
-              <Title title="Nouveau devis" subtitle="Remplissez les informations ci-dessous pour générer un devis." />
-              <InfoClient />
-              <Formule FormulePrice={FormulePrice} setFormulePrice={setFormulePrice} Temps={Temps} setTemps={setTemps} />
-              <Fonctionnalite fonctionnalites={fonctionnalites} setFonctionnalites={setFonctionnalites} />
-              <Frais herbergement={herbergement} setHebergement={setHebergement} domaine={domaine} setDomaine={setDomaine} />
+              <Title 
+                title="Nouveau devis" 
+                subtitle="Remplissez les informations ci-dessous pour générer un devis." 
+              />
+              <InfoClient 
+                prenom={prenom} 
+                setPrenom={setPrenom} 
+                nom={nom} 
+                setNom={setNom} 
+                entreprise={entreprise} 
+                setEntreprise={setEntreprise} 
+                email={email} 
+                setEmail={setEmail} 
+                telephone={telephone} 
+                setTelephone={setTelephone} 
+                objet={objet} 
+                setObjet={setObjet} 
+              />
+              <Formule 
+                FormulePrice={FormulePrice} 
+                setFormulePrice={setFormulePrice} 
+                Temps={Temps} 
+                setTemps={setTemps} 
+              />
+              <Fonctionnalite 
+                fonctionnalites={fonctionnalites} 
+                setFonctionnalites={setFonctionnalites} 
+              />
+              <Frais 
+                herbergement={herbergement} 
+                setHebergement={setHebergement} 
+                domaine={domaine} 
+                setDomaine={setDomaine} 
+              />
               <Intervention />
-              <Remise nombre={nombre} setNombre={setNombre} raison={raison} setRaison={setRaison} />
-              <Recapitulatif totalFormule={totalFormule} totalFonctionnalites={totalFonctionnalites} totalFrais={totalFrais} remise={remise} Temps={Temps} />
+              <Remise 
+                nombre={nombre} 
+                setNombre={setNombre} 
+                raison={raison} 
+                setRaison={setRaison} 
+              />
+              <Recapitulatif 
+                totalFormule={totalFormule} 
+                totalFonctionnalites={totalFonctionnalites} 
+                totalFrais={totalFrais} 
+                remise={remise} 
+                Temps={Temps} />
               <Footer />
             </>
           }
@@ -63,7 +114,25 @@ export default function AppRouter() {
             <>
               <Loader />
               <Header />
-              <Title title="Aperçu du devis" subtitle="Voici un aperçu du devis généré." />
+              <Title 
+                title="Aperçu du devis" 
+                subtitle="Voici un aperçu du devis généré." 
+              />
+              <Apercu 
+                prenom={prenom} 
+                nom={nom} 
+                entreprise={entreprise} 
+                email={email} 
+                telephone={telephone} 
+                objet={objet} 
+                FormulePrice={FormulePrice} 
+                Temps={Temps} 
+                fonctionnalites={fonctionnalites} 
+                herbergement={herbergement} 
+                domaine={domaine} 
+                nombre={nombre} 
+                raison={raison} 
+              />
               <Footer />
             </>
           }
