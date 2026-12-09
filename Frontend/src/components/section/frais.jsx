@@ -1,5 +1,6 @@
 import HeaderCard from '../ui/header_card'
 import FraisCard from '../ui/frais_card'
+import { HERBERGEMENT, DOMAINE } from '../../constants/tarifs'
 
 export default function Frais({herbergement, setHebergement, domaine, setDomaine}) {
     return (
@@ -10,16 +11,16 @@ export default function Frais({herbergement, setHebergement, domaine, setDomaine
                     <FraisCard
                         title="Hébergement"
                         temps="1 an"
-                        prix={100}
-                        checked={herbergement === 100}
-                        onChange={(e) => setHebergement(e.target.checked ? 100 : 0)}
+                        prix={HERBERGEMENT}
+                        checked={herbergement === HERBERGEMENT}
+                        onChange={(e) => setHebergement(e.target.checked ? HERBERGEMENT : 0)}
                     />
                     <FraisCard
                         title="Domaine"
                         temps="1 an"
-                        prix={10}
-                        checked={domaine === 10}
-                        onChange={(e) => setDomaine(e.target.checked ? 10 : 0)}
+                        prix={DOMAINE}
+                        checked={domaine === DOMAINE}
+                        onChange={(e) => setDomaine(e.target.checked ? DOMAINE : 0)}
                     />
                 </div>
             </div>

@@ -3,6 +3,7 @@ import Input from '../ui/input'
 import Bouton from '../ui/bouton'
 import { useState } from 'react'
 import TrashIcon from '../icon/trash-icon'
+import { TAUX_HORAIRE } from '../../constants/tarifs'
 
 export default function Fonctionnalite({fonctionnalites, setFonctionnalites}) {
     const [titre, setTitre] = useState('')
@@ -24,7 +25,7 @@ export default function Fonctionnalite({fonctionnalites, setFonctionnalites}) {
         setFonctionnalites(fonctionnalites.filter((fonctionnalite) => fonctionnalite.id !== id))
     }
 
-    const total = fonctionnalites.reduce((sum, item) => sum + item.temps, 0) * 35;
+    const total = fonctionnalites.reduce((sum, item) => sum + item.temps, 0) * TAUX_HORAIRE;
 
     return (
         <div className="container-2" id="fonctionnalites">

@@ -17,7 +17,6 @@ export default function Header() {
             <div className="nav__menu-inner">
               <Link to="/" className="nav__link">Formulaire</Link>
               <Link to="/apercu" className="nav__link">Aperçu</Link>
-              <Link to="/tarif" className="nav__link">Tarif</Link>
             </div>
           </nav>
 

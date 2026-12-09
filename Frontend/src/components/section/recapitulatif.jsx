@@ -1,13 +1,14 @@
 import Bouton from "../ui/bouton";
 import { Link } from "react-router-dom";
+import { ACOMPTE } from "../../constants/tarifs";
 
 export default function Recapitulatif({ totalFormule, totalFonctionnalites, totalFrais, remise, Temps }) {
 
     //! Total
-    const total = Math.round((totalFormule + totalFonctionnalites) * (1 - remise / 100))
+    const total = Math.round((totalFormule + totalFonctionnalites + totalFrais) * (1 - remise / 100))
 
     //! Acompte
-    const acompte = Math.round(total * 0.3)
+    const acompte = Math.round(total * ACOMPTE)
 
     //! Solde à la livraison
     const solde = total - acompte
@@ -31,16 +32,12 @@ export default function Recapitulatif({ totalFormule, totalFonctionnalites, tota
                     </div>
                     <div className="recapitulatif__item">
                         <p className="recapitulatif__label">Remise</p>
-                        <p className="recapitulatif__value recapitulatif__value--discount">{remise} %</p>
+                        <p className="recapitulatif__value recapitulatif__value--discount">{remise} % soit ~ {Math.round((totalFormule + totalFonctionnalites + totalFrais)) * (remise / 100)} €</p>
                     </div>
                     <div className="recapitulatif__separator"></div>
                     <div className="recapitulatif__item recapitulatif__item--total">
                         <p className="recapitulatif__label">Net à payer</p>
                         <p className="recapitulatif__value">{total} €</p>
-                    </div>
-                    <div className="recapitulatif__item recapitulatif__item--total">
-                        <p className="recapitulatif__label">Frais externes</p>
-                        <p className="recapitulatif__value">{totalFrais} €</p>
                     </div>
                 </div>
                 <div className="recapitulatif__modalities">

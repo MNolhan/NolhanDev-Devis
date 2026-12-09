@@ -1,6 +1,7 @@
 import { useRef } from 'react'
 import Bouton from '../ui/bouton'
 import html2pdf from 'html2pdf.js'
+import { TAUX_HORAIRE, ACOMPTE, VALIDITE_JOURS } from '../../constants/tarifs'
 
 export default function Apercu({
     prenom,
@@ -20,14 +21,14 @@ export default function Apercu({
 }) {
     const DevisRef = useRef(null);
 
-    const DatePlus30 = new Date();
-    DatePlus30.setDate(DatePlus30.getDate() + 30);
+    const DateValidité = new Date();
+    DateValidité.setDate(DateValidité.getDate() + VALIDITE_JOURS);
 
-    const totalFonctionnalites = fonctionnalites.reduce((acc, fonctionnalite) => acc + (fonctionnalite.temps * 35), 0);
+    const totalFonctionnalites = fonctionnalites.reduce((acc, fonctionnalite) => acc + (fonctionnalite.temps * TAUX_HORAIRE), 0);
     const totalFrais = herbergement + domaine;
-    const totalHT = FormulePrice + totalFonctionnalites - nombre;
+    const totalHT = Math.round((FormulePrice + totalFonctionnalites + totalFrais) * (1 - nombre / 100))
 
-    const acompte = Math.round(totalHT * 0.3)
+    const acompte = Math.round(totalHT * ACOMPTE)
     const solde = totalHT - acompte
 
     const telecharger = () => {
@@ -81,7 +82,7 @@ export default function Apercu({
 
                     <div className="apercu__objet">
                         <p className="apercu__objet-text">Objet : {objet}</p>
-                        <p className="apercu__objet-date">Date : {DatePlus30.toLocaleDateString()}</p>
+                        <p className="apercu__objet-date">Date : {DateValidité.toLocaleDateString()}</p>
                     </div>
 
                     <div className="apercu__tab">
@@ -102,7 +103,7 @@ export default function Apercu({
                                     <div key={fonctionnalite.id} className="apercu__tab-item">
                                         <p className="apercu__tab-item-text">{fonctionnalite.titre}</p>
                                         <p className="apercu__tab-item-text apercu__tab-item-text--mid">{fonctionnalite.temps} h</p>
-                                        <p className="apercu__tab-item-text apercu__tab-item-text--last">{fonctionnalite.temps * 35} €</p>
+                                        <p className="apercu__tab-item-text apercu__tab-item-text--last">{fonctionnalite.temps * TAUX_HORAIRE} €</p>
                                     </div>
                                     <div className="apercu__tab-item-separator"></div>
                                 </>
@@ -159,7 +160,7 @@ export default function Apercu({
                             </div>
                             <div className="apercu__total-sum">
                                 <p className="apercu__total-sum-text">Net à Payer</p>
-                                <p className="apercu__total-sum-price">{totalHT + totalFrais} €</p>
+                                <p className="apercu__total-sum-price">{totalHT} €</p>
                             </div>
                             <div className="apercu__total-right-item">
                                 <p className="apercu__total-right-text">Acompte 30 % à la signature</p>
