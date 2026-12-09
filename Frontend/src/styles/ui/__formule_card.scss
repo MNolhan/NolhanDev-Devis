@@ -44,7 +44,47 @@
         color: $gray-550;
     }
 
+    &__titre{
+        margin: 0;
+        padding: $space-md 0;
+        font-size: $fs-2xl;
+    }
+
     &__prix {
         margin: auto 0 0 0;
+    }
+}
+
+@media (max-width: $LaptopScreen) {
+    .FormuleCard {
+        padding: $space-md;
+
+        &__temps {
+            font-size: $fs-sm;
+        }
+
+        &__titre {
+            font-size: $fs-xl;
+        }
+
+        &__prix {
+            font-size: $fs-md;
+        }
+    }
+}
+
+@media (max-width: $mobileScreen) {
+    .FormuleCard {
+
+        &__titre {
+            font-size: $fs-lg;
+        }
+
+        &__titre,
+        &__description,
+        &__prix {
+            align-self: center;
+            text-align: center;
+        }
     }
 }

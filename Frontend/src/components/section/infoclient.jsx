@@ -19,7 +19,7 @@ export default function InfoClient({
     return (
         <>
             <Loader />
-            <div className="container-2" id="client">
+            <div className="container-2 container-2--first" id="client">
                 <div className="infoclient">
                     <HeaderCard icon="1" title="Client" />
                     <div className="infoclient__form">

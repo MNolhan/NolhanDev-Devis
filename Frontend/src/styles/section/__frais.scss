@@ -16,3 +16,12 @@
         gap: $space-lg;
     }
 }
+
+@media (max-width: $tabletScreen) {
+    .frais {
+        &__form {
+            grid-template-columns: 1fr;
+            gap: $space-xs;
+        }
+    }
+}

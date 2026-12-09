@@ -16,3 +16,21 @@
         gap: $space-md;
     }
 }
+
+@media (max-width: $LaptopScreen) {
+    .intervention {
+        &__form {
+            grid-template-columns: 1fr 1fr;
+            gap: $space-md;
+        }
+    }
+}
+
+@media (max-width: $tabletScreen) {
+    .intervention {
+        &__form {
+            grid-template-columns: 1fr;
+            gap: $space-xs;
+        }
+    }
+}

@@ -35,3 +35,11 @@
         color: $gray-950;
     }
 }
+
+@media (max-width: $tabletScreen) {
+    .input {
+        &__label {
+            font-size: $fs-sm;
+        }
+    }
+}

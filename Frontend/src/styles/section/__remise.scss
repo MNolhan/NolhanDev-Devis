@@ -16,3 +16,12 @@
         gap: $space-lg;
     }
 }
+
+@media (max-width: $tabletScreen) {
+    .remise {
+        &__form {
+            grid-template-columns: 1fr;
+            gap: $space-xs;
+        }
+    }
+}

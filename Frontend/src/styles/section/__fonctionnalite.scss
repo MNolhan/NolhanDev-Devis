@@ -12,7 +12,7 @@
 
     &__form {
         display: grid;
-        grid-template-columns: 1fr 200px 82.95px;
+        grid-template-columns: 5fr 200px 82.95px;
         gap: $space-lg;
 
         &-button{
@@ -76,6 +76,44 @@
 
         &-temps{
             font-size: $fs-lg;
+        }
+    }
+}
+
+@media (max-width: $LaptopScreen) {
+    .fonctionnalite {
+        &__form {
+            grid-template-columns: 4fr 150px 82.95px;
+        }
+    }
+}
+
+@media (max-width: $tabletScreen) {
+    .fonctionnalite {
+        &__form {
+            grid-template-columns: 1fr auto;
+            gap: $space-sm;
+
+            > :first-child {
+                grid-column: 1 / -1;
+            }
+        }
+    }
+}
+
+@media (max-width: $mobileScreen) {
+    .fonctionnalite {
+        &__form {
+            grid-template-columns: 1fr;
+            gap: $space-sm;
+        }
+
+        &__btn {
+            width: 100%;
+        }
+
+        &__vide{
+            text-align: center;
         }
     }
 }

@@ -20,6 +20,10 @@
         border: 1px solid $gray-150;
         background-color: $white;
         font-family: $font-family;
+
+        &--mobile{
+            display: none;
+        }
     }
 
     &__header{
@@ -311,5 +315,45 @@
         box-shadow: none;
         print-color-adjust: exact;
         -webkit-print-color-adjust: exact;
+    }
+}
+
+@media (max-width: $LaptopScreen) {
+    .apercu {
+        &__page{
+            zoom: 0.8;
+        }
+    }
+}
+
+@media (max-width: $tabletScreen) {
+    .apercu {
+        &__page{
+            zoom: 0.45;
+        }
+
+        &__actions{
+            flex-direction: column;
+            gap: $space-sm;
+        }
+    }
+}
+
+@media (max-width: $mobileScreen) {
+    .apercu {
+        &__page{
+            display: none;
+        }
+
+        &__page--mobile{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: $fs-4xl;
+            height: 100%;
+            width: 100%;
+            text-align: center;
+            padding: $space-2xl;
+        }
     }
 }

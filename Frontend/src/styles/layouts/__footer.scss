@@ -70,3 +70,13 @@
         }
     }
 }
+
+@media (max-width: $tabletScreen) {
+    .footer {
+        &__content {
+            flex-direction: column;
+            align-items: center;
+            gap: $space-md;
+        }
+    }
+}

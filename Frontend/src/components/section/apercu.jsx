@@ -53,8 +53,12 @@ export default function Apercu({
         <>
             <Loader />
             <div className="container-2" id="apercu">
+
+                <div className="apercu__page apercu__page--mobile">
+                    <p>Aperçu indisponible sur mobile</p>
+                </div>
+
                 <div className="apercu__page" ref={DevisRef}>
-                    
                     <header className="apercu__header">
                         <div className="apercu__logo">
                             <span className="apercu__logo-text">Nolhan</span>
@@ -224,12 +228,12 @@ export default function Apercu({
                         </div>
 
                     </div>
-
                 </div>
                 <div className="apercu__actions">
                     <Bouton variant="primary" onClick={telecharger}>Télécharger le devis</Bouton>
                     <Bouton variant="tertiary" onClick={imprimer}>Imprimer le devis</Bouton>
                 </div>
+
             </div>
         </>
     )
