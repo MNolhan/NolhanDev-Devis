@@ -33,4 +33,67 @@
     &__prix {
         margin: 0;
     }
+
+    &__title {
+        font-size: $fs-2xl;
+    }
+
+    &__temps {
+        font-size: $fs-lg;
+    }
+
+    &__prix {
+        font-size: $fs-xl;
+    }
+}
+
+@media (max-width: $LaptopScreen) {
+    .FraisCard {
+        padding: $space-md;
+
+        &__left {
+            gap: $space-md;
+        }
+
+        &__title {
+            font-size: $fs-xl;
+        }
+
+        &__temps {
+            font-size: $fs-md;
+        }
+
+        &__prix {
+            font-size: $fs-lg;
+        }
+    }
+}
+
+@media (max-width: $tabletScreen) {
+    .FraisCard {
+        &__left {
+            gap: $space-sm;
+        }
+    }
+}
+
+@media (max-width: $mobileScreen) {
+    .FraisCard {
+        flex-direction: column;
+        align-items: center;
+        gap: $space-sm;
+
+        &__title {
+            font-size: $fs-lg;
+        }
+
+        &__left {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        &__temps {
+            text-align: center;
+        }
+    }
 }

@@ -5,7 +5,7 @@ export default function Intervention(){
     return(
         <div className="container-2" id="interventions">
             <div className="intervention">
-                <HeaderCard icon="5" title="Intervention ultérieures" />
+                <HeaderCard icon="5" title="Interventions" />
                 <div className="intervention__form">
                     <InterventionCard title="Très légère" description="ex. Couleur, texte, image, lien" prix="5 - 30 €" />
                     <InterventionCard title="Légère" description="ex. Modifier une section" prix="31 - 60 €" />

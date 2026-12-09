@@ -29,6 +29,7 @@
     }
 
     &__label {
+        font-size: $fs-md;
         color : $gray-400;
     }
 
@@ -59,5 +60,36 @@
         flex-direction: column;
         gap : $space-xs;
         width: 100%;
+    }
+}
+
+@media (max-width: $LaptopScreen) {
+    .recapitulatif {
+        padding: $space-lg;
+        gap: $space-sm;
+
+        &__separator {
+            margin: $space-sm 0;
+        }
+
+        &__label {
+            font-size: $fs-sm;
+        }
+
+        &__value {
+            font-size: $fs-sm;
+        }
+
+        &__modalities {
+            padding: $space-sm;
+        }
+    }
+}
+
+@media (max-width: $tabletScreen){
+    .recapitulatif {
+        &__title {
+            font-size: $fs-xl;
+        }
     }
 }

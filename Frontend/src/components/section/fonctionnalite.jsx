@@ -35,7 +35,7 @@ export default function Fonctionnalite({fonctionnalites, setFonctionnalites}) {
                     <Input label="Fonctionnalité" name="titre" placeholder="Ex. Paiement en ligne" value={titre} onChange={(e) => setTitre(e.target.value)} />
                     <Input label="Temps" name="temps" type="number" placeholder="En heures" value={temps} onChange={(e) => setTemps(e.target.value)} />
                     <div className="fonctionnalite__form-button">
-                        <Bouton variant="primary" type="submit" onClick={ajouter} >Ajouter</Bouton>
+                        <Bouton variant="primary" className="fonctionnalite__btn" type="submit" onClick={ajouter} >Ajouter</Bouton>
                     </div>
                 </div>
                 <ul className="fonctionnalite__liste">

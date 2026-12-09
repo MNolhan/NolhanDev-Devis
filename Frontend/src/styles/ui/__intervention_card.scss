@@ -15,8 +15,59 @@
         margin: 0;
     }
 
+    &__title {
+        font-size: $fs-2xl;
+    }
+
+    &__description {
+        font-size: $fs-md;
+    }
+
+    &__prix {
+        font-size: $fs-lg;
+    }
+
     &:hover{
         border-color: $red-500;
         cursor: pointer;
+    }
+}
+
+@media (max-width: $LaptopScreen) {
+    .InterventionCard {
+        padding: $space-md;
+
+        &__title {
+            font-size: $fs-xl;
+        }
+
+        &__description {
+            font-size: $fs-sm;
+        }
+
+        &__prix {
+            font-size: $fs-md;
+        }
+    }
+}
+
+@media (max-width: $tabletScreen) {
+    .InterventionCard {
+        gap: $space-xs;
+    }
+}
+
+@media (max-width: $mobileScreen) {
+    .InterventionCard {
+        &__title {
+            font-size: $fs-lg;
+        }
+        
+        &__title,
+        &__description,
+        &__prix {
+            text-align: center;
+            align-self: center;
+        }
     }
 }

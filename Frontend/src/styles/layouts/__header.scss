@@ -36,6 +36,10 @@
       display: flex;
       gap: $space-2xl;
     }
+
+    &-actions{
+      display: none;
+    }
   }
 
   &__link {
@@ -68,6 +72,134 @@
         transform: scaleX(1);
         transform-origin: left;
       }
+    }
+  }
+
+  &__burger {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    gap: $space-2xs;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    z-index: $z-header;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+
+    span {
+      display: block;
+      width: 26px;
+      height: 2px;
+      border-radius: 2px;
+      background-color: $gray-75;
+      transition:
+        transform 0.35s cubic-bezier(0.68, -0.55, 0.27, 1.55),
+        opacity 0.2s ease,
+        background-color 0.3s ease;
+    }
+
+    &:hover span {
+      background-color: $red-500;
+    }
+
+    &--open {
+      span:nth-child(1) {
+        transform: translateY(6px) rotate(45deg);
+      }
+
+      span:nth-child(2) {
+        opacity: 0;
+        transform: scaleX(0);
+      }
+
+      span:nth-child(3) {
+        transform: translateY(-6px) rotate(-45deg);
+      }
+    }
+  }
+}
+
+@media (max-width: $tabletScreen) {
+  .nav {
+    &__burger {
+      display: flex;
+    }
+
+    &__btn {
+      width: 300px;
+    }
+
+    &__actions {
+      display: none;
+    }
+
+    &__menu {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: $z-dropdown;
+      overflow-y: auto;
+      background-color: $gray-950;
+
+      &-inner {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: $space-sm;
+        width: 100%;
+        max-width: 1200px;
+        min-height: 100%;
+        padding: $space-5xl $space-lg $space-lg;
+      }
+
+      &-actions {
+        display: flex;
+        width: 100%;
+        margin-top: auto;
+      }
+
+      &--open {
+        display: block;
+      }
+    }
+
+    &__link {
+      color: $gray-400;
+      font-size: $fs-4xl;
+      font-weight: $fw-bold;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+
+      &:hover {
+        color: $gray-75;
+      }
+    }
+  }
+}
+
+body:has(.nav__menu--open) {
+  overflow: hidden;
+}
+
+@media (max-width: $mobileScreen) {
+  .nav {
+
+    &__btn {
+      width: 100%;
+    }
+
+    &__menu {
+      &-inner {
+        padding: $space-5xl $space-lg $space-lg;
+      }
+    }
+
+    &__link {
+      font-size: $fs-2xl;
     }
   }
 }
