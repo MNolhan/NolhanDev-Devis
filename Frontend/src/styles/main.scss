@@ -1,0 +1,69 @@
+@use './abstracts/__variables' as *;
+
+// -- Container --
+
+@use './abstracts/__container' as *;
+
+// -- Layouts --
+
+@use './layouts/__header' as *;
+@use './layouts/__title' as *;
+@use './layouts/__footer' as *;
+@use './layouts/__pagenotfound' as *;
+
+// -- UI --
+
+@use './ui/__input' as *;
+@use './ui/__header_card' as *;
+@use './ui/__formule_card' as *;
+@use './ui/__frais_card' as *;
+@use './ui/__intervention_card' as *;
+@use './ui/__bouton' as *;
+@use './ui/__scrollwatcher' as *;
+@use './ui/__loader' as *;
+
+// -- Section --
+
+@use './section/__infoclient' as *;
+@use './section/__formule' as *;
+@use './section/__frais' as *;
+@use './section/__intervention' as *;
+@use './section/__remise' as *;
+@use './section/__fonctionnalite' as *;
+@use './section/__recapitulatif' as *;
+@use './section/__apercu' as *;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+::selection {
+  background-color: $red-400;
+  color: $white;
+}
+
+body {
+  margin: 0;
+  background-color: $gray-50;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+// -- Scrollbar --
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: $gray-50;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, $red-500, $red-400);
+  border-radius: $radius-sm;
+}

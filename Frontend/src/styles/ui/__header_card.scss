@@ -1,0 +1,23 @@
+@use '../abstracts/_variables' as *;
+
+.HeaderCard {
+    display: flex;
+    align-items: center;
+    gap: $space-md;
+
+    &__icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 30px;
+        width: 30px;
+        background-color: $red-500;
+        font-weight: $fw-bold;
+        color: $gray-75;
+        border-radius: 50%;
+    }
+
+    &__title {
+        margin: 0;
+    }
+}

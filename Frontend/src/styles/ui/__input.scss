@@ -1,0 +1,37 @@
+@use '../abstracts/_variables' as *;
+
+.input {
+    display: flex;
+    flex-direction: column;
+    gap: $space-2xs;
+
+    &__field {
+        padding: $space-sm;
+        border: 1px solid $gray-200;
+        border-radius: $radius-xs;
+        background-color: $white;
+        color: $gray-950;
+        font-family: $font-family;
+        font-size: $fs-sm;
+        font-weight: $fw-semibold;
+        transition: border-color 0.15s ease, box-shadow 0.15s ease;
+
+        &::placeholder {
+            color: $gray-550;
+            font-weight: $fw-semibold;
+        }
+
+        &:focus {
+            outline: none;
+            border-color: $red-500;
+            box-shadow: 0 0 0 3px $red-50;
+        }
+    }
+
+    &__label {
+        font-family: $font-family;
+        font-size: $fs-md;
+        font-weight: $fw-semibold;
+        color: $gray-950;
+    }
+}

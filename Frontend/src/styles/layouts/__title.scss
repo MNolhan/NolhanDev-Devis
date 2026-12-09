@@ -1,0 +1,16 @@
+@use '../abstracts/_variables' as *;
+
+.title {
+    display : flex;
+    flex-direction: column;
+    font-family: $font-family;
+    margin: 0 0 $space-lg;
+
+    &__main {
+        margin: 0;
+    }
+
+    &__subtitle{
+        margin: 0;
+    }
+}

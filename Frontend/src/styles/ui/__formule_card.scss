@@ -1,0 +1,50 @@
+@use '../abstracts/_variables' as *;
+
+.FormuleCard {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid $gray-200;
+    padding: $space-lg;
+    border-radius: $radius-xs;
+
+    &__header{
+        display: flex;
+        justify-content: space-between;
+    }
+
+    &__temps{
+        margin: 0;
+    }
+
+    &__radio {
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    box-sizing: border-box;
+    border: 2px solid $gray-300;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: border 0.15s ease;
+
+        &:checked {
+            border: 6px solid $red-500;
+        }
+    }
+
+    &:has(.FormuleCard__radio:checked) {
+        border-color: $red-500;
+        background-color: $red-50;
+    }
+
+    &__description {
+        margin: 0 0 $space-md;
+        font-family: $font-family;
+        font-size: $fs-sm;
+        color: $gray-550;
+    }
+
+    &__prix {
+        margin: auto 0 0 0;
+    }
+}

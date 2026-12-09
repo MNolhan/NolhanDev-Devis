@@ -1,0 +1,72 @@
+@use '../abstracts/_variables' as *;
+
+
+.footer {
+    margin-top: $space-2xl;
+    background-color: $gray-950;
+
+    &__content {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: $space-md $space-xl;
+        padding: $space-lg $space-4xl;
+        background-color: $gray-950;
+    }
+
+    &__credit {
+        display: flex;
+        align-items: center;
+        font-family: $font-family;
+        font-size: $fs-md;
+
+        &-text {
+            color: $gray-400;
+        }
+
+        &-accent {
+            font-weight: $fw-bold;
+            color: $red-500;
+        }
+    }
+
+    &__social {
+        display: flex;
+        align-items: center;
+        gap: $space-md;
+
+        &-link {
+            text-decoration: none;
+            font-family: $font-family;
+            color: $gray-400;
+            border: $border;
+            padding: $space-xs;
+            border-radius: $radius-sm;
+            transition: $transition-base;
+
+            &:hover {
+                transform: translateY(-0.1rem);
+                color: $red-400;
+                border-color: $red-400;
+            }
+        }
+    }
+
+    &__nav {
+        font-family: $font-family;
+        font-size: $fs-md;
+
+        &-link {
+            display: flex;
+            text-decoration: none;
+            color: $gray-400;
+            transition: $transition-base;
+
+            &:hover {
+                color: $red-400;
+                cursor: pointer;
+            }
+        }
+    }
+}

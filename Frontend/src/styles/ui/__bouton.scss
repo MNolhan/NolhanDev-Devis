@@ -1,0 +1,45 @@
+@use '../abstracts/_variables' as *;
+
+.btn {
+  display: flex;
+  align-items: center;
+  gap: $space-xs;
+  font-weight: $fw-medium;
+  padding: $space-sm $space-md;
+  font-size: $fs-sm;
+  border-radius: $radius-lg;
+  text-decoration: none;
+  font-family: $font-family;
+  transition: all 0.3s ease;
+
+  &--primary {
+    display: flex;
+    justify-content: center;
+    background-color: $red-500;
+    color: $gray-75;
+    border: 1px solid $red-500;
+  }
+
+  &--secondary {
+    display: flex;
+    justify-content: center;
+    background-color: transparent;
+    border: $border;
+    color: $gray-75;
+  }
+
+  &--tertiary {
+    display: flex;
+    justify-content: center;
+    background-color: transparent;
+    border: 1px solid $gray-150;
+    color: $gray-950;
+  }
+
+  &:hover {
+    background-color: transparent;
+    color: $red-500;
+    border: 1px solid $red-500;
+    cursor: pointer;
+  }
+}

@@ -1,0 +1,73 @@
+@use '../abstracts/_variables' as *;
+
+.header {
+  background-color: $gray-950;
+}
+
+.nav {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: $space-md $space-xl;
+  padding: $space-lg 0;
+  background-color: $gray-950;
+
+  &__logo {
+    z-index: $z-header;
+    color: $gray-75;
+    font-family: $font-family;
+    font-size: $fs-xl;
+    font-weight: $fw-bold;
+    text-decoration: none;
+
+    &-text {
+      color: $gray-75;
+    }
+
+    &-accent {
+      color: $red-500;
+    }
+  }
+
+  &__menu {
+    &-inner {
+      display: flex;
+      gap: $space-2xl;
+    }
+  }
+
+  &__link {
+    position: relative;
+    color: $gray-400;
+    font-family: $font-family;
+    font-size: $fs-sm;
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-underline-offset: 6px;
+    transition: $transition-base;
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: -3px;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background-color: $red-500;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.3s ease-in-out;
+    }
+
+    &:hover {
+      color: $gray-75;
+
+      &::after {
+        transform: scaleX(1);
+        transform-origin: left;
+      }
+    }
+  }
+}

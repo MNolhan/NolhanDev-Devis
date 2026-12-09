@@ -1,0 +1,315 @@
+@use '../abstracts/_variables' as *;
+
+.containerprint {
+    flex: 1;
+    display: grid;
+    grid-template-rows: repeat(5, auto) 1fr;
+    gap: $space-xl;
+    padding: $space-lg $space-2xl;
+}
+
+.apercu {
+    font-family: $font-family;
+
+    &__page{
+        display: flex;
+        flex-direction: column;
+        width: 210mm;
+        min-height: 296mm;
+        margin: 0 auto;
+        border: 1px solid $gray-150;
+        background-color: $white;
+        font-family: $font-family;
+    }
+
+    &__header{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: $space-xl $space-2xl;
+        background-color: $gray-950;
+        font-weight: $fw-bold;
+    }
+
+    &__logo {
+        z-index: $z-header;
+        color: $gray-75;
+        font-size: $fs-lg;
+        font-weight: $fw-bold;
+        text-decoration: none;
+
+        &-text {
+            color: $gray-75;
+        }
+
+        &-accent {
+            color: $red-500;
+        }
+    }
+
+    &__text {
+        font-size: $fs-md;
+        color: $gray-75;
+        margin: 0;
+    }
+
+    &__info{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+
+        &-title{
+            margin: 0 0 $space-2xs 0;
+            font-size: $fs-sm;
+            font-weight: $fw-bold;
+            color: $red-600;
+            text-transform: uppercase;
+        }
+
+        &-text{
+            margin: 0;
+            font-size: $fs-sm;
+        }
+    }
+
+    &__objet {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        font-size: $fs-sm;
+        background-color: $gray-200;
+        padding: $space-xs $space-lg;
+        border-radius: $radius-sm;
+
+        &-text,
+        &-date {
+            margin: 0;
+        }
+    }
+
+    &__tab-header{
+        display: grid;
+        grid-template-columns: 1fr 100px 100px;
+        border-bottom: 1px solid $gray-400;
+        padding: 0 0 $space-xs 0;
+
+        &-text {
+            margin: 0;
+            font-size: $fs-sm;
+            text-transform: uppercase;
+            font-weight: $fw-bold;
+            color: $gray-600;
+
+            &--mid {
+                display: flex;
+                justify-content: center;
+            }
+
+            &--last {
+                display: flex;
+                justify-content: flex-end;
+            }
+        }
+    }
+
+    &__tab-item{
+        display: grid;
+        grid-template-columns: 1fr 100px 100px;
+        padding: $space-xs 0;
+
+        &-text {
+            margin: 0;
+            font-size: $fs-sm;
+            color: $gray-950;
+
+            &--mid {
+                display: flex;
+                justify-content: center;
+            }
+
+            &--last {
+                display: flex;
+                justify-content: flex-end;
+            }
+        }
+
+        &-separator {
+            border-bottom: 1px solid $gray-150;
+        }
+    }
+
+    &__total{
+        display: flex;
+        justify-content: space-between;
+        font-size: $fs-xs;
+
+        &-left{
+
+            &-title {
+                margin: $space-sm 0 $space-2xs 0;
+                font-size: $fs-xs;
+                font-weight: $fw-bold;
+                color: $red-600;
+                text-transform: uppercase;
+            }
+
+            &-text {
+                margin: 0;
+                color: $gray-400;
+                width: 325px;
+            }
+        }
+
+        &-right{
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            font-size: $fs-sm;
+
+            &-item {
+                display: flex;
+                justify-content: space-between;
+                width: 300px;
+                padding: 0 0 $space-xs;
+            }
+
+            &-text {
+                margin: 0;
+            }
+
+            &-price {
+                margin: 0;
+                font-weight: $fw-bold;
+            }
+        }
+
+        &-sum {
+            display: flex;
+            justify-content: space-between;
+            width: 300px;
+            padding: $space-xs $space-sm;
+            background-color: $gray-950;
+            color: $gray-75;
+            font-size: $fs-lg;
+            border-radius: $radius-sm;
+            margin: 0 0 $space-xs;
+
+            &-text {
+                margin: 0;
+                font-weight: $fw-bold;
+                text-transform: uppercase;
+            }
+
+            &-price {
+                margin: 0;
+                font-weight: $fw-bold;
+            }
+        }
+    }
+
+    &__intervention {
+        &-list{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: $space-sm;
+        }
+
+        &-title {
+            margin: 0 0 $space-sm 0;
+            font-size: $fs-sm;
+            color: $red-600;
+            text-transform: uppercase;
+        }
+
+        &-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: $space-sm $space-md;
+            border: 1px dashed $gray-200;
+            border-radius: $radius-md;
+
+            &-title {
+                margin: 0;
+                font-size: $fs-xs;
+                color: $gray-950;
+            }
+
+            &-text {
+                margin: 0;
+                font-size: $fs-xs;
+                color: $gray-950;
+            }
+        }
+    }
+
+    &__footer {
+        margin-top: auto;
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: $space-2xl;
+
+        &-left {
+            &-text {
+                margin: 0;
+                font-size: $fs-sm;
+
+                &--bold {
+                    font-weight: $fw-bold;
+                }
+            }
+        }
+
+        &-right {
+            display: flex;
+            flex-direction: column;
+            gap: $space-2xs;
+
+            &-text {
+                margin: 0;
+                font-size: $fs-xs;
+            }
+
+            &-signature {
+                border: 1px solid $gray-100;
+                width: 250px;
+                height: 96.5px;
+            }
+        }
+    }
+
+    &__actions{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: $space-2xl 0 0;
+        gap: $space-lg;
+    }
+}
+
+@page {
+    size: A4;
+    margin: 0;
+}
+
+@media print {
+    body * {
+        visibility: hidden;
+    }
+
+    .apercu__page,
+    .apercu__page * {
+        visibility: visible;
+    }
+
+    .apercu__page {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 210mm;
+        min-height: 296mm;
+        margin: 0;
+        box-shadow: none;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+}
