@@ -4,10 +4,10 @@ import { Link } from "react-router-dom";
 export default function Recapitulatif({ totalFormule, totalFonctionnalites, totalFrais, remise, Temps }) {
 
     //! Total
-    const total = ((totalFormule + totalFonctionnalites) * (1 - remise / 100))
+    const total = Math.round((totalFormule + totalFonctionnalites) * (1 - remise / 100))
 
     //! Acompte
-    const acompte = total * 0.3
+    const acompte = Math.round(total * 0.3)
 
     //! Solde à la livraison
     const solde = total - acompte
