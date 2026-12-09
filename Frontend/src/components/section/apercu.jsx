@@ -218,8 +218,7 @@ export default function Apercu({
             </div>
             <div className="apercu__actions">
                 <Bouton variant="primary" onClick={telecharger}>Télécharger le devis</Bouton>
-                <Bouton variant="primary" onClick={imprimer}>Imprimer le devis</Bouton>
-                <Bouton variant="tertiary" onClick={telecharger}>Envoyer par email</Bouton>
+                <Bouton variant="tertiary" onClick={imprimer}>Imprimer le devis</Bouton>
             </div>
         </div>
     )
