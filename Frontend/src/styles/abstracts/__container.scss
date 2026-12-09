@@ -57,10 +57,6 @@ $container-wide: 1560px;
   }
 }
 
-.containerprint{
-  padding: $space-xl $space-2xl;
-}
-
 .navcontainer {
   @extend %container-wide;
   padding: 0 $space-2xl;

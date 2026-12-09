@@ -28,6 +28,7 @@ export default function AppRouter() {
   const [objet, setObjet] = useState('')
 
   //! Formule
+  const [Titre, setTitre] = useState('')
   const [FormulePrice, setFormulePrice] = useState(0)
   const [Temps, setTemps] = useState('À définir')
   const totalFormule = FormulePrice
@@ -80,6 +81,8 @@ export default function AppRouter() {
                 setFormulePrice={setFormulePrice} 
                 Temps={Temps} 
                 setTemps={setTemps} 
+                Titre={Titre} 
+                setTitre={setTitre} 
               />
               <Fonctionnalite 
                 fonctionnalites={fonctionnalites} 
@@ -127,6 +130,7 @@ export default function AppRouter() {
                 objet={objet} 
                 FormulePrice={FormulePrice} 
                 Temps={Temps} 
+                Titre={Titre}
                 fonctionnalites={fonctionnalites} 
                 herbergement={herbergement} 
                 domaine={domaine} 
