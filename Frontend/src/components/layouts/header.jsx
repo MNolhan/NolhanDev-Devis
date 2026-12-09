@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import Bouton from "../ui/bouton";
 
 export default function Header() {
@@ -6,11 +7,11 @@ export default function Header() {
       <div className="navcontainer">
         <header className="nav" id="nav">
 
-          <a href="/" className="nav__logo">
+          <Link to="/" className="nav__logo">
             <span className="nav__logo-text">Nolhan</span>
             <span className="nav__logo-accent">Dev</span>
             <span className="nav__logo-text">.</span>
-          </a>
+          </Link>
 
           <nav className="nav__menu" id="nav-menu">
             <div className="nav__menu-inner">
