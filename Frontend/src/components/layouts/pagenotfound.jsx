@@ -1,5 +1,5 @@
 import Bouton from '../ui/bouton'
-import ArrowRightIcon from '../Icon/arrowright-icon'
+import ArrowRightIcon from '../icon/arrowright-icon'
 
 export default function PagenotFound() {
   return (
