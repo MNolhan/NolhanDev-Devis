@@ -19,6 +19,8 @@
 
 @media (max-width: $tabletScreen) {
     .remise {
+        padding: $space-lg $space-xl;
+
         &__form {
             grid-template-columns: 1fr;
             gap: $space-xs;

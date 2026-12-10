@@ -2,7 +2,7 @@ import HeaderCard from '../ui/header_card'
 import Input from '../ui/input'
 import Bouton from '../ui/bouton'
 import { useState } from 'react'
-import TrashIcon from '../icon/trash-icon'
+import TrashIcon from '../icon/close-icon'
 import { TAUX_HORAIRE } from '../../constants/tarifs'
 
 export default function Fonctionnalite({fonctionnalites, setFonctionnalites}) {
@@ -50,7 +50,7 @@ export default function Fonctionnalite({fonctionnalites, setFonctionnalites}) {
                                 <h2 className="fonctionnalite__item-title">{fonctionnalite.titre}</h2>
                                 <div className="fonctionnalite__item-right">
                                     <h3 className="fonctionnalite__item-temps">{fonctionnalite.temps} h</h3>
-                                    <Bouton variant="tertiary" type="button" onClick={() => supprimer(fonctionnalite.id)} aria-label="Supprimer"><TrashIcon /></Bouton>
+                                    <button className="fonctionnalite__item-delete" type="button" onClick={() => supprimer(fonctionnalite.id)} aria-label="Supprimer"><TrashIcon /></button>
                                 </div>
                             </li>
                             <div className="fonctionnalite__separator"></div>
@@ -58,7 +58,7 @@ export default function Fonctionnalite({fonctionnalites, setFonctionnalites}) {
                     ))}
                     {fonctionnalites.length !== 0 && (
                         <div className="fonctionnalite__total">
-                            <h2 className="fonctionnalite__total-title">Prix des Fonctionnalités</h2>
+                            <h2 className="fonctionnalite__total-title">Prix total</h2>
                             <h3 className="fonctionnalite__total-temps">{total} €</h3>
                         </div>
                     )}

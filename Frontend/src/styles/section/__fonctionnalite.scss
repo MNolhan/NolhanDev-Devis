@@ -50,8 +50,25 @@
         justify-content: space-between;
         padding: 0 $space-lg;
 
-        &-title, &-temps{
-            font-size: $fs-lg;
+        &-title,
+        &-temps{
+            margin: 0;
+            font-size: $fs-md;
+            font-weight: $fw-medium;
+        }
+
+        &-delete{
+            width: 20px;
+            height: 20px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: $gray-500;
+            padding: 0;
+
+            &:hover {
+                color: $red-500;
+            }
         }
 
         &-right{
@@ -62,19 +79,17 @@
         }
     }
 
-    &__total{
+    &__total {
         display: flex;
         flex-direction: row;
         align-items: center;
         justify-content: space-between;
-        padding: 0 $space-lg;
+        padding: $space-xs $space-lg 0 $space-lg;
         color: $red-500;
 
-        &-title{
-            font-size: $fs-lg;
-        }
-
-        &-temps{
+        &-title,
+        &-temps {
+            margin: 0;
             font-size: $fs-lg;
         }
     }
@@ -82,14 +97,57 @@
 
 @media (max-width: $LaptopScreen) {
     .fonctionnalite {
+        &__item{
+            padding: 0 $space-md;
+
+            &-title,
+            &-temps{
+                font-size: $fs-sm;
+            }
+
+            &-right{
+                gap: $space-lg;
+            }
+        }
+
+        &__total {
+            &-title,
+            &-temps {
+                font-size: $fs-md;
+            }
+        }
+
         &__form {
             grid-template-columns: 4fr 150px 82.95px;
+        }
+
+        &__total {
+            padding: $space-sm $space-md 0 $space-md;
         }
     }
 }
 
 @media (max-width: $tabletScreen) {
     .fonctionnalite {
+        padding: $space-lg $space-xl;
+
+        &__item{
+            padding: 0 $space-sm;
+
+            &-right{
+                gap: $space-md;
+            }
+        }
+
+        &__total {
+            padding: $space-2xs $space-sm 0 $space-sm;
+
+            &-title,
+            &-temps {
+                font-size: $fs-sm;
+            }
+        }
+
         &__form {
             grid-template-columns: 1fr auto;
             gap: $space-sm;
@@ -106,6 +164,16 @@
         &__form {
             grid-template-columns: 1fr;
             gap: $space-sm;
+        }
+
+        &__item{
+            &-title {
+                max-width: 125px;
+            }
+
+            &-right{
+                gap: $space-xs;
+            }
         }
 
         &__btn {

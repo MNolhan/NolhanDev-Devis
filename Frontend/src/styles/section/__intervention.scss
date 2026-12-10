@@ -28,6 +28,8 @@
 
 @media (max-width: $tabletScreen) {
     .intervention {
+        padding: $space-lg $space-xl;
+
         &__form {
             grid-template-columns: 1fr;
             gap: $space-xs;

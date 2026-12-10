@@ -17,15 +17,43 @@ $container-wide: 1560px;
 
 .container {
   @extend %container-base;
-  padding: $space-2xl $gutter;
+  padding: $space-2xl $space-2xl;
+
+  @media (max-width: $wideScreen) {
+    padding: $space-xl $space-2xl;
+  }
+
+  @media (max-width: $DesktopScreen) {
+    padding: $space-lg $space-2xl;
+  }
 
   @media (max-width: $LaptopScreen) {
-    padding: $space-xl $gutter;
+    padding: $space-lg $space-xl;
   }
 
   &-2 {
     @extend %container-base;
-    padding: $space-xs $gutter;
+    padding: $space-xs $space-2xl;
+
+    @media (max-width: $wideScreen) {
+      padding: $space-xs $space-2xl;
+    }
+
+    @media (max-width: $DesktopScreen) {
+      padding: $space-xs $space-2xl;
+    }
+
+    @media (max-width: $LaptopScreen) {
+      padding: $space-xs $space-xl;
+    }
+
+    @media (max-width: $tabletScreen) {
+      padding: $space-xs $space-lg;
+    }
+
+    @media (max-width: $mobileScreen) {
+      padding: $space-xs $space-md;
+    }
 
     &--first {
       padding-top: 0;

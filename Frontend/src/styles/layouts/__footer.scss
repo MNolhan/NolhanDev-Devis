@@ -74,9 +74,18 @@
 @media (max-width: $tabletScreen) {
     .footer {
         &__content {
+            padding: $space-lg $space-2xl;
             flex-direction: column;
             align-items: center;
             gap: $space-md;
+        }
+    }
+}
+
+@media (max-width: $mobileScreen) {
+    .footer {
+        &__content {
+            padding: $space-lg $space-xl;
         }
     }
 }
