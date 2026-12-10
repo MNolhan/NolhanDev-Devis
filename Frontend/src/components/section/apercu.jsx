@@ -52,7 +52,7 @@ export default function Apercu({
     return (
         <>
             <Loader />
-            <div className="container-2" id="apercu">
+            <div className="container-2 container-2--first" id="apercu">
 
                 <div className="apercu__page apercu__page--mobile">
                     <p>Aperçu indisponible sur mobile</p>

@@ -17,9 +17,9 @@
         width: 210mm;
         min-height: 296mm;
         margin: 0 auto;
-        border: 1px solid $gray-150;
         background-color: $white;
         font-family: $font-family;
+        box-shadow: 4px 3px 3px rgba($gray-950, 0.25);
 
         &--mobile{
             display: none;
@@ -342,18 +342,23 @@
 @media (max-width: $mobileScreen) {
     .apercu {
         &__page{
-            display: none;
+            &--mobile{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                border: 1px solid $gray-150;
+                font-size: $fs-4xl;
+                height: 100%;
+                width: 100%;
+                text-align: center;
+                padding: $space-2xl;
+            }
         }
+    }
 
-        &__page--mobile{
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-size: $fs-4xl;
-            height: 100%;
-            width: 100%;
-            text-align: center;
-            padding: $space-2xl;
-        }
+    .apercu__page:not(.apercu__page--mobile) {
+        position: absolute;
+        top: 0;
+        left: -10000px;
     }
 }
