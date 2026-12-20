@@ -57,6 +57,10 @@ $container-wide: 1560px;
 
     &--first {
       padding-top: 0;
+
+      &--last {
+        padding-bottom: 0;
+      }
     }
   }
 }
@@ -72,7 +76,6 @@ $container-wide: 1560px;
 
 .footercontainer {
   @extend %container-wide;
-  margin-top: $space-md;
   padding: 0 $space-2xl;
 
   @media (max-width: $tabletScreen) {

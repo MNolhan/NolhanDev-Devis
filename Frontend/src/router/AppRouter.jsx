@@ -14,9 +14,10 @@ import Apercu from '../components/section/apercu'
 import ScrollToTop from '../components/ui/scrolltotop'
 
 import { useState } from 'react'
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, useNavigate } from 'react-router-dom'
 
 export default function AppRouter() {
+  const navigate = useNavigate()
 
   //! Client
   const [prenom, setPrenom] = useState('')
@@ -46,8 +47,13 @@ export default function AppRouter() {
   const [raison, setRaison] = useState('')
   const remise = nombre
 
+  const handleSubmit = (e) => {
+    e.preventDefault()
+    navigate('/apercu')
+  }
+
   return (
-    <BrowserRouter>
+    <>
       <ScrollToTop />
       <ScrollWatcher />
       <Routes>
@@ -56,55 +62,57 @@ export default function AppRouter() {
           element={
             <>
               <Header />
-              <Title 
-                title="Nouveau devis" 
-                subtitle="Remplissez les informations ci-dessous pour générer un devis." 
-              />
-              <InfoClient 
-                prenom={prenom} 
-                setPrenom={setPrenom} 
-                nom={nom} 
-                setNom={setNom} 
-                entreprise={entreprise} 
-                setEntreprise={setEntreprise} 
-                email={email} 
-                setEmail={setEmail} 
-                telephone={telephone} 
-                setTelephone={setTelephone} 
-                objet={objet} 
-                setObjet={setObjet} 
-              />
-              <Formule 
-                FormulePrice={FormulePrice} 
-                setFormulePrice={setFormulePrice} 
-                Temps={Temps} 
-                setTemps={setTemps} 
-                Titre={Titre} 
-                setTitre={setTitre} 
-              />
-              <Fonctionnalite 
-                fonctionnalites={fonctionnalites} 
-                setFonctionnalites={setFonctionnalites} 
-              />
-              <Frais 
-                herbergement={herbergement} 
-                setHebergement={setHebergement} 
-                domaine={domaine} 
-                setDomaine={setDomaine} 
-              />
-              <Intervention />
-              <Remise 
-                nombre={nombre} 
-                setNombre={setNombre} 
-                raison={raison} 
-                setRaison={setRaison} 
-              />
-              <Recapitulatif 
-                totalFormule={totalFormule} 
-                totalFonctionnalites={totalFonctionnalites} 
-                totalFrais={totalFrais} 
-                remise={remise} 
-                Temps={Temps} />
+              <form id="devis-form" onSubmit={handleSubmit}>
+                <Title 
+                  title="Nouveau devis" 
+                  subtitle="Remplissez les informations ci-dessous pour générer un devis." 
+                />
+                <InfoClient 
+                  prenom={prenom} 
+                  setPrenom={setPrenom} 
+                  nom={nom} 
+                  setNom={setNom} 
+                  entreprise={entreprise} 
+                  setEntreprise={setEntreprise} 
+                  email={email} 
+                  setEmail={setEmail} 
+                  telephone={telephone} 
+                  setTelephone={setTelephone} 
+                  objet={objet} 
+                  setObjet={setObjet} 
+                />
+                <Formule 
+                  FormulePrice={FormulePrice} 
+                  setFormulePrice={setFormulePrice} 
+                  Temps={Temps} 
+                  setTemps={setTemps} 
+                  Titre={Titre} 
+                  setTitre={setTitre} 
+                />
+                <Fonctionnalite 
+                  fonctionnalites={fonctionnalites} 
+                  setFonctionnalites={setFonctionnalites} 
+                />
+                <Frais 
+                  herbergement={herbergement} 
+                  setHebergement={setHebergement} 
+                  domaine={domaine} 
+                  setDomaine={setDomaine} 
+                />
+                <Intervention />
+                <Remise 
+                  nombre={nombre} 
+                  setNombre={setNombre} 
+                  raison={raison} 
+                  setRaison={setRaison} 
+                />
+                <Recapitulatif 
+                  totalFormule={totalFormule} 
+                  totalFonctionnalites={totalFonctionnalites} 
+                  totalFrais={totalFrais} 
+                  remise={remise} 
+                  Temps={Temps} />
+              </form>
               <Footer />
             </>
           }
@@ -140,6 +148,6 @@ export default function AppRouter() {
         />
         <Route path="*" element={<PageNotFound />} />
       </Routes>
-    </BrowserRouter>
+    </>
   )
 }

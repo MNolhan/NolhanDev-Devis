@@ -59,7 +59,7 @@ export default function Recapitulatif({ totalFormule, totalFonctionnalites, tota
                     </div>
                 </div>
                 <div className="recapitulatif__actions">
-                    <Bouton variant="primary" as={Link} to="/apercu">Générer le devis</Bouton>
+                    <Bouton variant="primary" type="submit">Générer le devis</Bouton>
                     <Bouton variant="secondary">Enregistrer le devis</Bouton>
                 </div>
             </div>

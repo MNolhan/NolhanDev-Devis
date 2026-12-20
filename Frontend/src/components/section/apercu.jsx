@@ -20,6 +20,8 @@ export default function Apercu({
     nombre, //? Remise
     raison,
 }) {
+
+    // -- Info Devis -- 
     const DevisRef = useRef(null);
 
     const DateValidité = new Date();
@@ -32,27 +34,26 @@ export default function Apercu({
     const acompte = Math.round(totalHT * ACOMPTE)
     const solde = totalHT - acompte
 
+    // -- Actions --
+
     const telecharger = () => {
         html2pdf()
             .set({
                 margin: 0,
                 filename: `Devis - ${prenom} ${nom} - ${entreprise}.pdf`,
-                html2canvas: { scale: 2, scrollY: 0 },
-                jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }
+                image: { type: 'jpeg', quality: 0.98 },
+                html2canvas: { scale: 2, scrollY: 0, windowWidth: 1200 },
+                jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' },
+                pagebreak: { mode: ['css', 'legacy'] },
             })
             .from(DevisRef.current)
             .save()
     }
 
-    const imprimer = () => {
-        document.title = `Devis - ${prenom} ${nom} - ${entreprise}`
-        window.print()
-    }
-
     return (
         <>
             <Loader />
-            <div className="container-2 container-2--first" id="apercu">
+            <div className="container-2 container-2--first container-2--first--last" id="apercu">
 
                 <div className="apercu__page apercu__page--mobile">
                     <p>Aperçu indisponible sur mobile</p>
@@ -106,14 +107,14 @@ export default function Apercu({
                                 </div>
                                 <div className="apercu__tab-item-separator"></div>
                                 {fonctionnalites.map((fonctionnalite) => (
-                                    <>
-                                        <div key={fonctionnalite.id} className="apercu__tab-item">
+                                    <div key={fonctionnalite.id}>
+                                        <div className="apercu__tab-item">
                                             <p className="apercu__tab-item-text">{fonctionnalite.titre}</p>
                                             <p className="apercu__tab-item-text apercu__tab-item-text--mid">{fonctionnalite.temps} h</p>
                                             <p className="apercu__tab-item-text apercu__tab-item-text--last">{fonctionnalite.temps * TAUX_HORAIRE} €</p>
                                         </div>
                                         <div className="apercu__tab-item-separator"></div>
-                                    </>
+                                    </div>
                                 ))}
                                 { herbergement > 0 && (
                                     <>
@@ -231,7 +232,6 @@ export default function Apercu({
                 </div>
                 <div className="apercu__actions">
                     <Bouton variant="primary" onClick={telecharger}>Télécharger le devis</Bouton>
-                    <Bouton variant="tertiary" onClick={imprimer}>Imprimer le devis</Bouton>
                 </div>
 
             </div>

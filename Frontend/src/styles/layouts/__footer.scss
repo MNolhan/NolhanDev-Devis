@@ -2,8 +2,8 @@
 
 
 .footer {
-    margin-top: $space-2xl;
     background-color: $gray-950;
+    margin-top: $space-2xl;
 
     &__content {
         display: flex;
@@ -68,6 +68,18 @@
                 cursor: pointer;
             }
         }
+    }
+}
+
+@media (max-width: $wideScreen){
+    .footer {
+        margin-top: $space-xl;
+    }
+}
+
+@media (max-width: $DesktopScreen){
+    .footer {
+        margin-top: $space-lg;
     }
 }
 
